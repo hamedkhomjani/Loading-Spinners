@@ -209,16 +209,6 @@ body {
     }
 }
 
-@keyframes spVolRot {
-    from {
-        transform: rotate(0deg);
-    }
-
-    to {
-        transform: rotate(360deg);
-    }
-}
-
 
 /* Spinner Vortex: Nebula Spiral */
 .sp-vortex {
@@ -276,43 +266,6 @@ body {
     50% {
         transform: rotate(90deg) scale(0.5);
         opacity: 0.5;
-    }
-}
-
-@keyframes spSlices {
-    0% {
-        border-top-color: rgba(var(--sp-rgb), 0.8);
-        border-right-color: rgba(var(--sp-rgb), 0.2);
-        border-bottom-color: rgba(var(--sp-rgb), 0.2);
-        border-left-color: rgba(var(--sp-rgb), 0.2);
-    }
-
-    25% {
-        border-top-color: rgba(var(--sp-rgb), 0.2);
-        border-right-color: rgba(var(--sp-rgb), 0.8);
-        border-bottom-color: rgba(var(--sp-rgb), 0.2);
-        border-left-color: rgba(var(--sp-rgb), 0.2);
-    }
-
-    50% {
-        border-top-color: rgba(var(--sp-rgb), 0.2);
-        border-right-color: rgba(var(--sp-rgb), 0.2);
-        border-bottom-color: rgba(var(--sp-rgb), 0.8);
-        border-left-color: rgba(var(--sp-rgb), 0.2);
-    }
-
-    75% {
-        border-top-color: rgba(var(--sp-rgb), 0.2);
-        border-right-color: rgba(var(--sp-rgb), 0.2);
-        border-bottom-color: rgba(var(--sp-rgb), 0.2);
-        border-left-color: rgba(var(--sp-rgb), 0.8);
-    }
-
-    100% {
-        border-top-color: rgba(var(--sp-rgb), 0.8);
-        border-right-color: rgba(var(--sp-rgb), 0.2);
-        border-bottom-color: rgba(var(--sp-rgb), 0.2);
-        border-left-color: rgba(var(--sp-rgb), 0.2);
     }
 }
 
@@ -425,6 +378,7 @@ body {
 /* Spinner Clock: Precision Movement */
 .sp-clock {
     border: 2px solid rgba(var(--sp-rgb), 0.2);
+    border-radius: 50%;
 }
 
 .sp-clock:before,
@@ -453,16 +407,6 @@ body {
 }
 
 @keyframes spClockStep {
-    from {
-        transform: rotate(0deg);
-    }
-
-    to {
-        transform: rotate(360deg);
-    }
-}
-
-@keyframes spClock {
     from {
         transform: rotate(0deg);
     }
@@ -547,16 +491,6 @@ body {
     }
 }
 
-@keyframes spTexture {
-    from {
-        background-position: 0 0;
-    }
-
-    to {
-        background-position: 10px 0;
-    }
-}
-
 
 /* Spinner LoadBar: Liquid Capsule */
 .sp-loadbar {
@@ -589,16 +523,6 @@ body {
     100% {
         width: 0%;
         left: 100%;
-    }
-}
-
-@keyframes spLoadBar {
-    from {
-        background-position: 0 0;
-    }
-
-    to {
-        background-position: 20px 0;
     }
 }
 
@@ -648,16 +572,6 @@ body {
 .sp-hydrogen .sp-electron:nth-child(2) {
     transform: rotateX(70deg);
     animation: spCircRot 1.5s linear infinite;
-}
-
-@keyframes spHydro {
-    from {
-        transform: rotate(0deg);
-    }
-
-    to {
-        transform: rotate(360deg);
-    }
 }
 
 
